@@ -23,7 +23,12 @@ import type { SiteSettings } from "@/lib/content";
  * through the scrubber.
  *
  * Every link resolves. The original design had twelve anchors with no href.
+ *
+ * The copyright is held by the company, not the studio name the site trades
+ * under, so it is fixed here rather than read from settings.
  */
+
+const COPYRIGHT_HOLDER = "Caparison Soft LLC";
 
 const LINKS = [
   { label: "Work", href: "/#work" },
@@ -43,7 +48,6 @@ export default function Footer({ settings }: { settings?: SiteSettings }) {
   const email = settings?.email ?? "hello@caparisonstudio.com";
   const socials = settings?.socials?.length ? settings.socials : SOCIALS;
   const location = settings?.location ?? "Cut in Berlin · Delivered worldwide";
-  const name = settings?.studioName ?? "Caparison Studio";
 
   return (
     <footer className="on-dark relative overflow-hidden">
@@ -156,7 +160,7 @@ export default function Footer({ settings }: { settings?: SiteSettings }) {
                 height={345}
                 className="h-4 w-auto opacity-70"
               />
-              © {new Date().getFullYear()} {name}
+              © {new Date().getFullYear()} {COPYRIGHT_HOLDER}
             </span>
             <span>
               <span aria-hidden="true" className="mr-2.5 text-white/25">
