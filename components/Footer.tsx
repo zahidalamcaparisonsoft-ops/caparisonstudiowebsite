@@ -45,7 +45,7 @@ const SOCIALS = [
 ];
 
 export default function Footer({ settings }: { settings?: SiteSettings }) {
-  const email = settings?.email ?? "hello@caparisonstudio.com";
+  const email = settings?.email ?? "zahid@caparisonstudios.com";
   const socials = settings?.socials?.length ? settings.socials : SOCIALS;
   const location = settings?.location ?? "Cut in Berlin · Delivered worldwide";
 

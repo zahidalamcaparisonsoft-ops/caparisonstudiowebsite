@@ -86,7 +86,7 @@ const orgSchema = {
   description:
     "Video editing studio for teams that publish every week. Long-form, shorts, podcasts and product films.",
   url: SITE,
-  email: "hello@caparisonstudio.com",
+  email: "zahid@caparisonstudios.com",
   foundingDate: "2021",
   address: {
     "@type": "PostalAddress",
