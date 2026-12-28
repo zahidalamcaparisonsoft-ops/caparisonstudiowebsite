@@ -146,7 +146,11 @@ export async function getSettings(): Promise<SiteSettings> {
       r?.tagline,
       "A video editing studio for teams that publish every week.",
     ),
-    email: str(r?.email, "zahid@caparisonstudios.com"),
+    // The saved row can still hold the retired address. Any other saved value wins.
+    email: str(
+      r?.email === "hello@caparisonstudio.com" ? null : r?.email,
+      "zahid@caparisonstudios.com",
+    ),
     location: str(r?.location, "Cut in Berlin · Delivered worldwide"),
     logoUrl: str(r?.logo_url, "/logo-mark.png"),
     wordmarkUrl: str(r?.wordmark_url, "/logo-wordmark.png"),
